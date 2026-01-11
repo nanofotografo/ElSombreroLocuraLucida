@@ -1,0 +1,7 @@
+{
+  "name": "El Té de la Locura Lúcida",
+  "description": "Una aplicación de acompañamiento terapéutico basada en el arquetipo del Sombrerero Loco para la sanación emocional a través del absurdo y la metáfora.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
